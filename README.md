@@ -1,16 +1,26 @@
-## Hi there 👋
+# ¡Hola! Soy Silvana Muñoz Velázquez 
 
-<!--
-**silvanamunozzz/silvanamunozzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en computación** (2026-B) con interés en aprender, desarrollar soluciones tecnológicas y crecer profesionalmente.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologías e intereses
+
+* **Desarrollo web:** HTML, CSS, JavaScript y creación de aplicaciones web.
+* **Inteligencia artificial:** fundamentos, herramientas y aplicaciones prácticas.
+* **Ciberseguridad:** seguridad informática, buenas prácticas y protección de datos.
+* **Control de versiones:** Git y GitHub.
+
+---
+
+## 🎯 Metas académicas y profesionales
+
+* **A corto plazo:** dominar lo básico de Git y GitHub, avanzar con éxito en mis materias de ingeniería y construir mis primeros proyectos.
+* **A mediano y largo plazo:** participar en proyectos colaborativos y desarrollar experiencia profesional en el área de ingeniería que más me apasione
+
+---
+
+## 📫 Cómo contactarme
+
+* **GitHub:** [@silvanamunozzz](https://github.com/silvanamunozzz)
+* **Correo electrónico:** silvana_munoz2445@alumnos.udg.mx
